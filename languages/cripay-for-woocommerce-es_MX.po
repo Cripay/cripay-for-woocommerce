@@ -1,0 +1,411 @@
+# Translation of Cripay for WooCommerce.
+# This file is distributed under the same license as the plugin (GPLv2 or later).
+msgid ""
+msgstr ""
+"Project-Id-Version: Cripay for WooCommerce\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_MX\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: cripay-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: cripay-for-woocommerce.php:3
+msgid "Cripay for WooCommerce"
+msgstr "Cripay para WooCommerce"
+
+#. Plugin URI of the plugin
+#: cripay-for-woocommerce.php:4
+msgid "https://cripay.app/integrations/woocommerce"
+msgstr "https://cripay.app/es/integrations/woocommerce"
+
+#. Description of the plugin
+#: cripay-for-woocommerce.php:5
+msgid "Accept USDT, USDC and Bitcoin in WooCommerce. Customers pay on Cripay's hosted checkout, into your own wallet or your Cripay Wallet."
+msgstr "Acepta USDT, USDC y Bitcoin en WooCommerce. Tus clientes pagan en el checkout de Cripay, a tu propia billetera o a tu Cripay Wallet."
+
+#. Author of the plugin
+#: cripay-for-woocommerce.php:10
+#: includes/class-cripay-admin.php:215
+#: includes/class-cripay-gateway.php:23
+msgid "Cripay"
+msgstr "Cripay"
+
+#. Author URI of the plugin
+#: cripay-for-woocommerce.php:11
+msgid "https://cripay.app"
+msgstr "https://cripay.app/es"
+
+#: cripay-for-woocommerce.php:112
+msgid "Settings"
+msgstr "Ajustes"
+
+#: includes/class-cripay-admin.php:62
+#: includes/class-cripay-admin.php:200
+msgid "Webhook connected: Cripay will notify this store when payments are confirmed."
+msgstr "Webhook conectado: Cripay avisará a esta tienda cuando se confirmen los pagos."
+
+#: includes/class-cripay-admin.php:86
+msgid "Cripay did not accept the API key. Copy it again from Cripay → Developers → API keys."
+msgstr "Cripay no aceptó la clave de API. Vuelve a copiarla en Cripay → Desarrolladores → Claves de API."
+
+#: includes/class-cripay-admin.php:89
+msgid "This API key cannot manage webhooks. Create a key with the webhooks:write permission, or add the webhook by hand and paste its secret."
+msgstr "Esta clave de API no puede gestionar webhooks. Crea una clave con el permiso webhooks:write, o agrega el webhook a mano y pega su secreto."
+
+#: includes/class-cripay-admin.php:92
+msgid "Your Cripay account already has the maximum number of webhook endpoints. Delete one you no longer use in Cripay → Developers → Webhooks, then save again."
+msgstr "Tu cuenta de Cripay ya tiene el máximo de endpoints de webhook. Borra uno que ya no uses en Cripay → Desarrolladores → Webhooks y vuelve a guardar."
+
+#. translators: %s: webhook URL.
+#: includes/class-cripay-admin.php:96
+#, php-format
+msgid "Cripay cannot reach %s. The store needs a public address (not localhost or a private network) for Cripay to confirm payments."
+msgstr "Cripay no puede llegar a %s. La tienda necesita una dirección pública (no localhost ni una red privada) para que Cripay confirme los pagos."
+
+#: includes/class-cripay-admin.php:98
+msgid "The webhook could not be connected right now. Save the settings again in a moment, or add it by hand in Cripay → Developers → Webhooks and paste its secret."
+msgstr "No se pudo conectar el webhook ahora. Vuelve a guardar los ajustes en un momento, o agrégalo a mano en Cripay → Desarrolladores → Webhooks y pega su secreto."
+
+#: includes/class-cripay-admin.php:106
+#: includes/class-cripay-admin.php:120
+msgid "You are not allowed to do this."
+msgstr "No tienes permiso para hacer esto."
+
+#: includes/class-cripay-admin.php:143
+msgid "Cripay refused a payment because your fee credit is used up. Customers cannot pay with crypto until you top it up."
+msgstr "Cripay rechazó un pago porque se agotó tu crédito de comisiones. Tus clientes no pueden pagar con cripto hasta que lo recargues."
+
+#: includes/class-cripay-admin.php:147
+msgid "Cripay refused a payment because your business has no payout wallet for the networks it accepts. Add one in Cripay → Profile → Payout wallets."
+msgstr "Cripay rechazó un pago porque tu negocio no tiene billetera de cobro para las redes que acepta. Agrega una en Cripay → Perfil → Billeteras de cobro."
+
+#: includes/class-cripay-admin.php:151
+msgid "Cripay refused a payment because every network your business accepts is paused right now. Accept another network in Cripay → Profile → Networks and currencies."
+msgstr "Cripay rechazó un pago porque todas las redes que acepta tu negocio están en pausa ahora. Acepta otra red en Cripay → Perfil → Redes y monedas."
+
+#. translators: %s: currency code.
+#: includes/class-cripay-admin.php:156
+#, php-format
+msgid "Cripay does not take payments priced in %s yet, so customers cannot pay with crypto in this currency."
+msgstr "Cripay todavía no acepta pagos con precio en %s, así que tus clientes no pueden pagar con cripto en esta moneda."
+
+#: includes/class-cripay-admin.php:159
+msgid "Cripay did not accept the API key, so customers cannot pay with crypto. Check the key in the Cripay settings."
+msgstr "Cripay no aceptó la clave de API, así que tus clientes no pueden pagar con cripto. Revisa la clave en los ajustes de Cripay."
+
+#. translators: %s: error message from Cripay's API.
+#: includes/class-cripay-admin.php:164
+#, php-format
+msgid "Cripay refused a payment: %s"
+msgstr "Cripay rechazó un pago: %s"
+
+#: includes/class-cripay-admin.php:202
+msgid "The webhook could not be connected. WooCommerce → Status → Logs (source \"cripay\") has the details."
+msgstr "No se pudo conectar el webhook. Los detalles están en WooCommerce → Estado → Registros (origen \"cripay\")."
+
+#: includes/class-cripay-admin.php:207
+msgid "Cripay: the single-file Cripay gateway from cripay.app is still active. Deactivate and delete it in Plugins (\"Cripay crypto payments for WooCommerce\"); this plugin replaces it and keeps its settings and orders."
+msgstr "Cripay: el gateway de un solo archivo de cripay.app sigue activo. Desactívalo y bórralo en Plugins (\"Cripay crypto payments for WooCommerce\"); este plugin lo reemplaza y conserva sus ajustes y pedidos."
+
+#: includes/class-cripay-admin.php:217
+msgid "Fix it"
+msgstr "Resolverlo"
+
+#: includes/class-cripay-admin.php:219
+msgid "Dismiss"
+msgstr "Descartar"
+
+#: includes/class-cripay-admin.php:235
+#: includes/class-cripay-admin.php:247
+#: includes/class-cripay-admin.php:249
+#: includes/class-cripay-gateway.php:62
+msgid "API key"
+msgstr "Clave de API"
+
+#: includes/class-cripay-admin.php:235
+msgid "Not set. Sign up at cripay.app, then create a key in Developers → API keys and paste it below."
+msgstr "Sin configurar. Regístrate en cripay.app, crea una clave en Desarrolladores → Claves de API y pégala abajo."
+
+#. translators: %s: business name in Cripay.
+#: includes/class-cripay-admin.php:242
+#, php-format
+msgid "Live mode, business \"%s\": customers pay real money to your payout wallets, or to your Cripay Wallet on networks where you have none."
+msgstr "Modo real, negocio \"%s\": tus clientes pagan con dinero real a tus billeteras de cobro, o a tu Cripay Wallet en las redes donde no tienes una."
+
+#. translators: %s: business name in Cripay.
+#: includes/class-cripay-admin.php:245
+#, php-format
+msgid "Test mode, business \"%s\": payments are simulated, no real money moves."
+msgstr "Modo de prueba, negocio \"%s\": los pagos se simulan, no se mueve dinero real."
+
+#: includes/class-cripay-admin.php:249
+msgid "Cripay did not accept this key, or could not be reached. Check the key and save again."
+msgstr "Cripay no aceptó esta clave o no respondió. Revisa la clave y vuelve a guardar."
+
+#: includes/class-cripay-admin.php:256
+msgid "Webhook"
+msgstr "Webhook"
+
+#: includes/class-cripay-admin.php:257
+msgid "Connected."
+msgstr "Conectado."
+
+#: includes/class-cripay-admin.php:257
+msgid "Not connected: orders cannot be marked paid until it is."
+msgstr "Sin conectar: los pedidos no pueden marcarse como pagados hasta que lo esté."
+
+#: includes/class-cripay-admin.php:265
+#: includes/class-cripay-admin.php:272
+msgid "Store currency"
+msgstr "Moneda de la tienda"
+
+#. translators: %s: currency code, for example USD.
+#: includes/class-cripay-admin.php:267
+#, php-format
+msgid "%s: supported."
+msgstr "%s: aceptada."
+
+#. translators: 1: store currency code; 2: list of supported currency codes.
+#: includes/class-cripay-admin.php:274
+#, php-format
+msgid "Cripay does not take payments priced in %1$s yet, so it stays hidden at checkout. It takes %2$s today."
+msgstr "Cripay todavía no acepta pagos con precio en %1$s, así que queda oculto en el checkout. Hoy acepta %2$s."
+
+#: includes/class-cripay-admin.php:286
+msgid "Networks"
+msgstr "Redes"
+
+#. translators: %s: list of networks and coins.
+#: includes/class-cripay-admin.php:288
+#, php-format
+msgid "Live today: %s. Choose which ones your customers see in Cripay → Profile → Networks and currencies."
+msgstr "Activas hoy: %s. Elige cuáles ven tus clientes en Cripay → Perfil → Redes y monedas."
+
+#: includes/class-cripay-admin.php:303
+msgid "Connect again"
+msgstr "Volver a conectar"
+
+#: includes/class-cripay-admin.php:303
+msgid "Connect webhook"
+msgstr "Conectar webhook"
+
+#: includes/class-cripay-blocks.php:66
+#: includes/class-cripay-gateway.php:51
+msgid "Crypto (USDT, USDC, Bitcoin)"
+msgstr "Cripto (USDT, USDC, Bitcoin)"
+
+#: includes/class-cripay-gateway.php:24
+msgid "Crypto payments on Cripay's hosted checkout: USDT, USDC and Bitcoin, paid into your own wallet or your Cripay Wallet. The order is marked paid when Cripay's signed webhook confirms the payment."
+msgstr "Pagos cripto en el checkout de Cripay: USDT, USDC y Bitcoin, a tu propia billetera o a tu Cripay Wallet. El pedido se marca como pagado cuando el webhook firmado de Cripay confirma el pago."
+
+#: includes/class-cripay-gateway.php:42
+msgid "Enable"
+msgstr "Activar"
+
+#: includes/class-cripay-gateway.php:44
+msgid "Accept crypto with Cripay"
+msgstr "Aceptar cripto con Cripay"
+
+#: includes/class-cripay-gateway.php:48
+msgid "Title"
+msgstr "Título"
+
+#: includes/class-cripay-gateway.php:50
+msgid "What customers see at checkout."
+msgstr "Lo que ven tus clientes en el checkout."
+
+#: includes/class-cripay-gateway.php:55
+msgid "Description"
+msgstr "Descripción"
+
+#: includes/class-cripay-gateway.php:57
+msgid "Shown under the title at checkout."
+msgstr "Se muestra debajo del título en el checkout."
+
+#: includes/class-cripay-gateway.php:58
+msgid "Pay with USDT, USDC or Bitcoin from any wallet or exchange. You will complete the payment on Cripay's secure checkout."
+msgstr "Paga con USDT, USDC o Bitcoin desde cualquier billetera o exchange. Completarás el pago en el checkout seguro de Cripay."
+
+#: includes/class-cripay-gateway.php:64
+msgid "From your Cripay console → Developers → API keys. A cpr_test_… key takes test payments with the simulator; a cpr_live_… key takes real ones."
+msgstr "En tu consola de Cripay → Desarrolladores → Claves de API. Una clave cpr_test_… toma pagos de prueba con el simulador; una cpr_live_… toma pagos reales."
+
+#: includes/class-cripay-gateway.php:68
+msgid "Webhook secret"
+msgstr "Secreto del webhook"
+
+#: includes/class-cripay-gateway.php:70
+msgid "Filled in for you when you save the API key (the plugin registers this store's webhook URL in Cripay). If that fails, add the webhook URL shown above in Cripay → Developers → Webhooks and paste its whsec_… secret here."
+msgstr "Se completa solo al guardar la clave de API (el plugin registra en Cripay la URL de webhook de esta tienda). Si falla, agrega la URL de webhook que se muestra arriba en Cripay → Desarrolladores → Webhooks y pega aquí su secreto whsec_…."
+
+#: includes/class-cripay-gateway.php:74
+msgid "Payment window (minutes)"
+msgstr "Plazo de pago (minutos)"
+
+#: includes/class-cripay-gateway.php:76
+msgid "How long the customer has to send the payment, from 5 to 2880 minutes. A transfer that arrives up to 24 hours late still completes the order."
+msgstr "Cuánto tiempo tiene el cliente para enviar el pago, de 5 a 2880 minutos. Una transferencia que llega hasta 24 horas tarde igual completa el pedido."
+
+#: includes/class-cripay-gateway.php:86
+msgid "Debug log"
+msgstr "Registro de depuración"
+
+#: includes/class-cripay-gateway.php:88
+msgid "Log every Cripay request and webhook"
+msgstr "Registrar cada solicitud y webhook de Cripay"
+
+#: includes/class-cripay-gateway.php:89
+msgid "In WooCommerce → Status → Logs, source \"cripay\". Errors are always logged."
+msgstr "En WooCommerce → Estado → Registros, origen \"cripay\". Los errores se registran siempre."
+
+#: includes/class-cripay-gateway.php:125
+msgid "That is not a Cripay API key: it starts with cpr_test_ or cpr_live_. The previous key was kept."
+msgstr "Esa no es una clave de API de Cripay: empieza con cpr_test_ o cpr_live_. Se conservó la clave anterior."
+
+#: includes/class-cripay-gateway.php:141
+msgid "That is not a webhook secret: it starts with whsec_. The previous secret was kept."
+msgstr "Ese no es un secreto de webhook: empieza con whsec_. Se conservó el secreto anterior."
+
+#. translators: %s: currency code, for example EUR.
+#: includes/class-cripay-gateway.php:201
+#, php-format
+msgid "Crypto payments are not available for prices in %s. Please choose another payment method."
+msgstr "Los pagos con cripto no están disponibles para precios en %s. Elige otro medio de pago."
+
+#. translators: 1: order number; 2: store name.
+#: includes/class-cripay-gateway.php:224
+#, php-format
+msgid "Order #%1$s at %2$s"
+msgstr "Pedido #%1$s en %2$s"
+
+#. translators: %s: currency code, for example ARS.
+#: includes/class-cripay-gateway.php:250
+#, php-format
+msgid "The %s exchange rate is briefly unavailable. Please try again in a minute."
+msgstr "La cotización de %s no está disponible por un momento. Intenta de nuevo en un minuto."
+
+#: includes/class-cripay-gateway.php:252
+msgid "Crypto payments are unavailable right now. Please try again in a moment or choose another payment method."
+msgstr "Los pagos con cripto no están disponibles en este momento. Vuelve a intentarlo en un momento o elige otro medio de pago."
+
+#. translators: 1: Cripay payment id; 2: "test" or "live".
+#: includes/class-cripay-gateway.php:259
+#, php-format
+msgid "Cripay payment %1$s created (%2$s mode). Waiting for the customer to pay."
+msgstr "Pago de Cripay %1$s creado (modo %2$s). Esperando el pago del cliente."
+
+#: includes/class-cripay-gateway.php:259
+msgid "live"
+msgstr "real"
+
+#: includes/class-cripay-gateway.php:259
+msgid "test"
+msgstr "de prueba"
+
+#: includes/class-cripay-gateway.php:312
+msgid "Your crypto payment is being confirmed on the network. This can take a few minutes; we will email you when the order is confirmed."
+msgstr "Tu pago con cripto se está confirmando en la red. Puede tardar unos minutos; te enviaremos un correo cuando el pedido esté confirmado."
+
+#. translators: 1: coin, for example USDT; 2: network, for example tron.
+#: includes/class-cripay-order-sync.php:208
+#, php-format
+msgid "%1$s on %2$s"
+msgstr "%1$s en %2$s"
+
+#. translators: 1: Cripay payment id; 2: amount and currency, for example 25.00 USD.
+#: includes/class-cripay-order-sync.php:216
+#, php-format
+msgid "Cripay payment %1$s confirmed for %2$s."
+msgstr "Pago de Cripay %1$s confirmado por %2$s."
+
+#. translators: %s: coin and network, for example USDT on tron.
+#: includes/class-cripay-order-sync.php:219
+#, php-format
+msgid "Paid in %s."
+msgstr "Pagado en %s."
+
+#. translators: %s: transaction hash.
+#: includes/class-cripay-order-sync.php:223
+#, php-format
+msgid "Transaction: %s."
+msgstr "Transacción: %s."
+
+#: includes/class-cripay-order-sync.php:226
+msgid "The customer sent more than the price and all of it reached your wallet; refund the difference from your wallet if you want to."
+msgstr "El cliente envió más que el precio y todo llegó a tu billetera; si quieres, devuelve la diferencia desde tu billetera."
+
+#: includes/class-cripay-order-sync.php:229
+msgid "The transfer arrived after the payment window had closed."
+msgstr "La transferencia llegó después de que cerró el plazo de pago."
+
+#: includes/class-cripay-order-sync.php:232
+msgid "Test mode: completed by the simulator, no real money moved."
+msgstr "Modo de prueba: completado por el simulador, no se movió dinero real."
+
+#. translators: %s: Cripay payment id.
+#: includes/class-cripay-order-sync.php:237
+#, php-format
+msgid "Cripay payment %s was also paid, but this order had already been paid. The money is in your wallet: refund the customer from it if the second payment was a mistake."
+msgstr "El pago de Cripay %s también se pagó, pero este pedido ya estaba pagado. El dinero está en tu billetera: devuélveselo al cliente desde ahí si el segundo pago fue un error."
+
+#. translators: 1: Cripay payment id; 2: amount and currency paid.
+#: includes/class-cripay-order-sync.php:240
+#, php-format
+msgid "Cripay payment %1$s confirmed for %2$s, which is less than the order total now. The order is on hold: check the order and ask the customer for the difference."
+msgstr "Pago de Cripay %1$s confirmado por %2$s, que es menos que el total actual del pedido. El pedido queda en espera: revísalo y pídele la diferencia al cliente."
+
+#. translators: %s: Cripay payment id.
+#: includes/class-cripay-order-sync.php:243
+#, php-format
+msgid "Cripay sent an event for payment %s with an amount or currency other than the one it was created with. Nothing was changed; check the payment in your Cripay console."
+msgstr "Cripay envió un evento del pago %s con un monto o moneda distintos de los de su creación. No se cambió nada; revisa el pago en tu consola de Cripay."
+
+#. translators: %s: Cripay payment id.
+#: includes/class-cripay-order-sync.php:247
+#, php-format
+msgid "Cripay payment %s is on hold: the money came from an address on a sanctions list. Do not ship or use the funds; contact Cripay support, which reviews the payment."
+msgstr "El pago de Cripay %s está retenido: el dinero vino de una dirección que está en una lista de sanciones. No envíes el pedido ni uses los fondos; contacta al soporte de Cripay, que revisa el pago."
+
+#. translators: %s: Cripay payment id.
+#: includes/class-cripay-order-sync.php:250
+#, php-format
+msgid "Cripay payment %s ended with only part of the amount received; that part is in your wallet. Contact the customer to collect the rest or refund it."
+msgstr "El pago de Cripay %s terminó con solo una parte del monto recibida; esa parte está en tu billetera. Contacta al cliente para cobrar el resto o devolverla."
+
+#. translators: %s: Cripay payment id.
+#: includes/class-cripay-order-sync.php:253
+#, php-format
+msgid "Cripay payment %s expired with nothing received. A transfer that still arrives within 24 hours completes this order; the customer can also pay again from their account."
+msgstr "El pago de Cripay %s venció sin recibir nada. Una transferencia que llegue dentro de 24 horas igual completa este pedido; el cliente también puede volver a pagar desde su cuenta."
+
+#. translators: %s: Cripay payment id.
+#: includes/class-cripay-order-sync.php:256
+#, php-format
+msgid "Cripay payment %s failed: the transaction did not go through. The customer can pay again from their account."
+msgstr "El pago de Cripay %s falló: la transacción no se completó. El cliente puede volver a pagar desde su cuenta."
+
+#. translators: 1: Cripay payment id; 2: coin and network.
+#: includes/class-cripay-order-sync.php:260
+#, php-format
+msgid "Cripay payment %1$s: the transfer in %2$s is on the network and waiting for confirmations."
+msgstr "Pago de Cripay %1$s: la transferencia en %2$s está en la red y espera confirmaciones."
+
+#. translators: %s: Cripay payment id.
+#: includes/class-cripay-order-sync.php:263
+#, php-format
+msgid "Cripay payment %s: the transfer is on the network and waiting for confirmations."
+msgstr "Pago de Cripay %s: la transferencia está en la red y espera confirmaciones."
+
+#. translators: %s: Cripay payment id.
+#: includes/class-cripay-order-sync.php:266
+#, php-format
+msgid "Cripay payment %s: less than the full amount arrived. The checkout shows the customer what is missing; the order completes when the rest arrives."
+msgstr "Pago de Cripay %s: llegó menos que el monto completo. El checkout le muestra al cliente lo que falta; el pedido se completa cuando llega el resto."
+
+#. translators: 1: Cripay payment id; 2: event reason.
+#: includes/class-cripay-order-sync.php:269
+#, php-format
+msgid "Cripay payment %1$s: %2$s."
+msgstr "Pago de Cripay %1$s: %2$s."

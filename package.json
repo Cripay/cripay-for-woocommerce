@@ -1,0 +1,13 @@
+{
+  "name": "@cripay/woocommerce-plugin",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Cripay for WooCommerce (PHP). The scripts run its tests; the plugin itself has no build step.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "test": "php tests/run.php",
+    "lint": "find . -name '*.php' -not -path './dist/*' -print0 | xargs -0 -n1 php -l > /dev/null",
+    "zip": "./scripts/build-zip.sh",
+    "e2e": "node tests/e2e.mjs"
+  }
+}
